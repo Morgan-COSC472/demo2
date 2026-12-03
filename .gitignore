@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local registry state and trusted model exports
+services/registry/var/
+services/registry/incoming/
+services/monitoring/var/
+var/
